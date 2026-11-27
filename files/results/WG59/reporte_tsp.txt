@@ -1,0 +1,27 @@
+REPORTE TSP - SWARM INTELLIGENCE (ACO)
+============================================================
+Dataset:                WG59 (59 ciudades)
+Algoritmo:              Ant Colony Optimization (Ant System elitista + 2-opt)
+Parametros:
+    hormigas       = 30
+    iteraciones    = 200
+    alpha          = 1.0
+    beta           = 3.0
+    rho            = 0.1
+    Q              = 1.0
+    elite          = 2.0
+    stall_limit    = 40
+    local_search   = True
+    semilla        = None
+Ciudad de inicio:       38 (Bremen) [elegida por el usuario]
+Distancia total:        1015.8428
+Tiempo de ejecucion:    0.80 s
+Archivo convergencia:   results\WG59\convergencia.csv
+Imagen de la ruta:      results\WG59\ruta.png
+Imagen convergencia:    results\WG59\convergencia.png
+
+Mejor ruta (indices 1..N, ciclo cerrado):
+38 -> 4 -> 25 -> 56 -> 2 -> 22 -> 40 -> 49 -> 3 -> 47 -> 6 -> 42 -> 41 -> 23 -> 31 -> 17 -> 36 -> 48 -> 59 -> 16 -> 20 -> 44 -> 33 -> 5 -> 53 -> 12 -> 58 -> 7 -> 55 -> 13 -> 11 -> 28 -> 57 -> 29 -> 15 -> 1 -> 21 -> 18 -> 26 -> 51 -> 32 -> 46 -> 24 -> 50 -> 43 -> 35 -> 19 -> 39 -> 34 -> 30 -> 45 -> 8 -> 54 -> 14 -> 37 -> 10 -> 9 -> 52 -> 27 -> 38
+
+Mejor ruta (nombres):
+Bremen -> Bremen -> Oldenburg -> Osnabrueck -> Bielefeld -> Muenster -> Dortmund -> Hagen -> Bochum -> Gelsen-Kirchen -> Essen -> Duisburg -> Duesseldorf -> Neuss -> Aachen -> Koeln -> Bonn -> Gummersburg -> Siegen -> Koblenz -> Mainz -> Frankfurt -> Aschaffenburg -> Darmstadt -> Mannheim -> Kaiserslautern -> Saarbruecken -> Freiburg -> Offenburg -> Karlsruhe -> Heilbronn -> Stuttgart -> Reutlingen -> Ulm -> Kempten -> Augsburg -> Muenchen -> Landshut -> Regensburg -> Ingolstadt -> Ansbach -> Fuerth -> Nuernburg -> Hersbruck -> Erlangen -> Bayreuth -> Lichtenfels -> Coburg -> Bamberg -> Wuerzburg -> Fulda -> Giessen -> Marburg -> Kassel -> Braunschweig -> Hannover -> Hamburg -> Kiel -> Rendsburg -> Bremen

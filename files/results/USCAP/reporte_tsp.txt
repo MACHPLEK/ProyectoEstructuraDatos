@@ -1,0 +1,27 @@
+REPORTE TSP - SWARM INTELLIGENCE (ACO)
+============================================================
+Dataset:                USCAP (50 ciudades)
+Algoritmo:              Ant Colony Optimization (Ant System elitista + 2-opt)
+Parametros:
+    hormigas       = 30
+    iteraciones    = 200
+    alpha          = 1.0
+    beta           = 3.0
+    rho            = 0.1
+    Q              = 1.0
+    elite          = 2.0
+    stall_limit    = 40
+    local_search   = True
+    semilla        = None
+Ciudad de inicio:       8 (Dover, Delaware) [aleatoria]
+Distancia total:        18852.4497
+Tiempo de ejecucion:    0.69 s
+Archivo convergencia:   results\USCAP\convergencia.csv
+Imagen de la ruta:      results\USCAP\ruta.png
+Imagen convergencia:    results\USCAP\convergencia.png
+
+Mejor ruta (indices 1..N, ciclo cerrado):
+8 -> 30 -> 7 -> 39 -> 21 -> 19 -> 29 -> 45 -> 32 -> 38 -> 48 -> 35 -> 22 -> 49 -> 23 -> 15 -> 16 -> 27 -> 41 -> 34 -> 26 -> 12 -> 37 -> 47 -> 2 -> 11 -> 5 -> 28 -> 44 -> 3 -> 31 -> 6 -> 50 -> 36 -> 43 -> 18 -> 24 -> 4 -> 25 -> 13 -> 14 -> 17 -> 42 -> 1 -> 9 -> 10 -> 40 -> 33 -> 46 -> 20 -> 8
+
+Mejor ruta (nombres):
+Dover, Delaware -> Trenton, New Jersey -> Hartford, Connecticut -> Providence, Rhode Island -> Boston, Massachusetts -> Augusta, Maine -> Concord, New Hampshire -> Montpelier, Vermont -> Albany, New York -> Harrisburg, Pennsylvania -> Charleston, West Virginia -> Columbus, Ohio -> Lansing, Michigan -> Madison, Wisconsin -> Saint Paul, Minnesota -> Des Moines, Iowa -> Topeka, Kansas -> Lincoln, Nebraska -> Pierre, South Dakota -> Bismarck, North Dakota -> Helena, Montana -> Boise, Idaho -> Salem, Oregon -> Olympia, Washington -> Juneau, Alaska -> Honolulu, Hawaii -> Sacramento, California -> Carson City, Nevada -> Salt Lake City, Utah -> Phoenix, Arizona -> Santa Fe, New Mexico -> Denver, Colorado -> Cheyenne, Wyoming -> Oklahoma City, Oklahoma -> Austin, Texas -> Baton Rouge, Louisiana -> Jackson, Mississippi -> Little Rock, Arkansas -> Jefferson City, Missouri -> Springfield, Illinois -> Indianapolis, Indiana -> Frankfort, Kentucky -> Nashville, Tennessee -> Montgomery, Alabama -> Tallahassee, Florida -> Atlanta, Georgia -> Columbia, South Carolina -> Raleigh, North Carolina -> Richmond, Virginia -> Annapolis, Maryland -> Dover, Delaware
