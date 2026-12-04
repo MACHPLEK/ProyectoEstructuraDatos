@@ -1,21 +1,5 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-TSP con ACO (Ant Colony Optimization) implementado desde cero.
-
-Datasets: WG59, USCAP, SGB128 (Burkardt, FSU). Si los archivos no estan en
-./data, se descargan automaticamente de:
-    https://people.sc.fsu.edu/~jburkardt/datasets/cities/
-
-Uso interactivo:      python tsp_aco.py
-Uso por argumentos:   python tsp_aco.py --dataset WG59 --start 5 --iters 300
-
-Convencion: los indices que ve el usuario son 1..N (como en los archivos de
-nombres). Internamente el codigo trabaja con 0..N-1.
-
-Salidas (en results/<DATASET>/):
-    reporte_tsp.txt, convergencia.csv, ruta.png, convergencia.png
-"""
 import argparse
 import csv
 import os
